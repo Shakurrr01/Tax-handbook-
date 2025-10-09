@@ -1,5 +1,5 @@
 import React from 'react';
-import { useLanguage } from '../contexts/LanguageContext';
+import { useLanguage } from '../hooks/useLanguage';
 import { DollarSign, FileText, Monitor, Smartphone, Calendar, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 

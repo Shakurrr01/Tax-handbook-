@@ -159,7 +159,7 @@ const IncomeTaxExplanation = () => {
                     <div className="documents-container">
                         <div className="document-category">
                             <h3>Annual Tax Due</h3>
-                            <div className="document-list">
+                            <div className="minimal-list">
                                 {[
                                     'FRW 2,000,000 – FRW 4,000,000 → FRW 60,000',
                                     'FRW 4,000,001 – FRW 7,000,000 → FRW 120,000',
@@ -199,7 +199,7 @@ const IncomeTaxExplanation = () => {
                     <div className="documents-container">
                         <div className="document-category">
                             <h3>PIT Marginal Rates</h3>
-                            <div className="document-list">
+                            <div className="minimal-list">
                                 {[
                                     'FRW 0 – FRW 720,000 → 0%',
                                     'FRW 720,001 – FRW 1,200,000 → 10%',

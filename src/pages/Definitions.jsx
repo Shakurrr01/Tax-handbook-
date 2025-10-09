@@ -7,112 +7,112 @@ const Definitions = () => {
   const definitions = [
     {
       term: "Taxpayer",
-      definition: "Any individual, legal entity (company, organisation, institution) or association of individuals (cooperative) subject to tax under Rwandan tax laws. Each must have a TIN.",
+      definition: "Any individual, legal entity (e.g., company, organisation or institution) or association of individuals (e.g., cooperative) that is subjected to tax according to the Rwandan tax laws. Each taxpayer must have a TIN.",
       icon: User,
       category: "Core Concepts",
       importance: "high"
     },
     {
       term: "TIN",
-      definition: "Taxpayer Identification Number - unique reference for all RRA interactions. No taxpayer should have more than one TIN per business.",
+      definition: "'TIN' refers to the Taxpayer Identification Number. This is a unique reference number to be used in all interactions with RRA. No taxpayer should ever have more than one TIN for the same business.",
       icon: Building,
       category: "Core Concepts",
       importance: "high"
     },
     {
       term: "Registration",
-      definition: "Two types: business/individual registration for TIN, and tax type registration when requirements are met.",
+      definition: "There are two types of 'registration' concerning RRA. Firstly, taxpayers must register their business, or register as an individual, and receive their unique Taxpayer Identification Number (TIN). Secondly, taxpayers must also register for each relevant tax type, as soon as they fulfil the requirements for that tax type.",
       icon: FileText,
       category: "Process Steps",
-      importance: "medium"
+      importance: "high"
     },
     {
       term: "Declaration",
-      definition: "Tax filing submission each period containing all required information, annexures, and forms for tax calculation.",
+      definition: "Taxpayers must submit a tax 'declaration' each tax period for each tax type for which they are registered. Declaring is also referred to as 'tax filing'. The tax declaration contains all the information, including annexures and declaration forms, required by RRA to determine the amount of tax due for that tax period.",
       icon: Calculator,
       category: "Process Steps",
       importance: "high"
     },
     {
       term: "Payment",
-      definition: "Tax payment to correct RRA account using the reference number received after declaration.",
+      definition: "After submitting a tax declaration, the taxpayer must then pay any tax due to the correct RRA account. The RRA reference number received after declaring ensures each payment is to the correct account.",
       icon: CreditCard,
       category: "Process Steps",
       importance: "high"
     },
     {
-      term: "Tax Period",
-      definition: "Time period the declaration refers to, varying by tax type. Not the same as deadline or declaration date.",
+      term: "Tax period",
+      definition: "The 'tax period' refers to the period of time that the declaration refers to, which varies by tax type. The declaration concerns the taxable activities during the tax period. Note that the tax period is often not the same as the deadline or the date at the time of declaration.",
       icon: Calendar,
       category: "Timing & Deadlines",
-      importance: "medium"
+      importance: "high"
     },
     {
       term: "Deadline",
-      definition: "Date by which declarations and payments must be submitted to avoid penalties. Filing period between tax period end and deadline.",
+      definition: "The deadline refers to the date that tax declarations and payments must be submitted by in order to avoid penalties and fines. Taxes can be declared and paid at any time between the end of the tax period and the deadline. This is referred to as the 'filing period'.",
       icon: Clock,
       category: "Timing & Deadlines",
       importance: "high"
     },
     {
       term: "Transaction",
-      definition: "Any payment or exchange of goods/services being bought or sold.",
+      definition: "A 'transaction' refers to any payment or exchange of goods or services being bought or sold.",
       icon: TrendingUp,
       category: "Business Terms",
       importance: "medium"
     },
     {
       term: "Annexures",
-      definition: "Additional spreadsheets with separate tabs for different transaction aspects during declaration.",
+      definition: "During the declaration process, many tax types require additional information to be submitted in 'annexures'. Typically, annexures are spreadsheets, with separate 'tabs' for different aspects, and are completed for every relevant transaction during the tax period.",
       icon: FileText,
       category: "Process Steps",
       importance: "medium"
     },
     {
       term: "Declaration Form",
-      definition: "Key information submission with totals of all relevant transactions during the tax period.",
+      definition: "During the declaration process, each tax type also requires the key information to be submitted in a 'declaration form'. This requires the total of all relevant transactions during the tax period.",
       icon: FileText,
       category: "Process Steps",
       importance: "high"
     },
     {
       term: "Turnover",
-      definition: "Total value of sales in a tax period (revenue, business income, total sales). Not the same as profit.",
+      definition: "'Turnover' refers to the total value of sales made by a taxpayer in a tax period. This may also be referred to as revenue, business income or total sales. Note that turnover is not the same as profit, as profit takes into account the taxpayer's business costs.",
       icon: TrendingUp,
       category: "Business Terms",
       importance: "medium"
     },
     {
       term: "Compliance",
-      definition: "Fulfilling all tax obligations: registering, declaring accurately, paying on time. Non-compliance leads to penalties.",
+      definition: "'Compliance' refers to the extent to which taxpayers fulfil all their tax obligations, including registering, declaring accurately and paying taxes on time. Businesses or individuals that are 'non-compliant' may face penalties, fines and other enforcement measures.",
       icon: CheckCircle,
       category: "Legal & Compliance",
       importance: "high"
     },
     {
       term: "Arrears",
-      definition: "Amounts owed to RRA including unpaid taxes after deadline, penalties, fines, and interests.",
+      definition: "'Arrears' refers to any amount owed by taxpayers to RRA. This includes any unpaid taxes after the deadline, and unpaid penalties, fines and interests.",
       icon: AlertTriangle,
       category: "Legal & Compliance",
       importance: "medium"
     },
     {
       term: "Refunds",
-      definition: "VAT amounts owed by RRA to taxpayers (tax credits for other types). Received as cash or credit notes.",
+      definition: "'Refunds' refers to any amount of VAT owed by RRA to taxpayers. These are also referred to as 'tax credits' for other tax types. 'Refunds' can be received by taxpayers in the form of 'cash' while tax credits in the form of 'credit notes' that can be deducted against future taxes, or cash.",
       icon: RefreshCw,
       category: "Financial Terms",
       importance: "medium"
     },
     {
       term: "Consignment",
-      definition: "Group of goods declared together when importing/exporting (container load, truck load).",
+      definition: "A 'consignment' refers to any group of goods that is declared together when importing or exporting. Typically, this refers to the 'container load' or 'truck load' that is being transported together.",
       icon: Package,
       category: "Trade & Customs",
       importance: "low"
     },
     {
       term: "FRW",
-      definition: "Rwandan Francs - currency for all declarations and payments unless otherwise specified.",
+      definition: "'FRW' refers to Rwandan Francs. This is the currency of Rwanda and the currency that all declarations and payments must be made in unless otherwise specified.",
       icon: Coins,
       category: "Financial Terms",
       importance: "medium"
@@ -132,7 +132,7 @@ const Definitions = () => {
 
   const getImportanceColor = (importance) => {
     switch (importance) {
-      case 'high': return '#1e40af'; // RRA Blue
+      case 'high': return '#093e61'; // Navy Blue
       case 'medium': return '#eab308'; // RRA Yellow
       case 'low': return '#16a34a'; // RRA Green
       default: return '#6b7280';
@@ -214,7 +214,7 @@ const Definitions = () => {
         {favorites.size > 0 && (
           <div className="favorites-section">
             <h2>Your Favorites</h2>
-            <div className="favorites-list">
+            <div className="minimal-list">
               {Array.from(favorites).map(term => {
                 const definition = definitions.find(def => def.term === term);
                 if (!definition) return null;

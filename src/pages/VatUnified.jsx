@@ -1,5 +1,5 @@
 import React from 'react';
-import { useLanguage } from '../contexts/LanguageContext';
+import { useLanguage } from '../hooks/useLanguage';
 import { Receipt, FileText, Monitor, AlertTriangle } from 'lucide-react';
 
 const VatUnified = () => {
@@ -323,7 +323,7 @@ const VatUnified = () => {
                                     return <h3 key={itemIndex} className="content-subheading">{item.text}</h3>;
                                 } else if (item.type === 'list') {
                                     return (
-                                        <ul key={itemIndex} className="content-list">
+                                        <ul key={itemIndex} className="minimal-list">
                                             {item.items.map((listItem, listIndex) => (
                                                 <li key={listIndex} className="content-list-item">{listItem}</li>
                                             ))}

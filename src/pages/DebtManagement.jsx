@@ -32,7 +32,7 @@ const DebtManagement = () => {
               <p>
                 A tax debt is the amount of money a taxpayer (individual or business) owes to a tax authority due to:
               </p>
-              <ul className="debt-causes-list">
+              <ul className="minimal-list">
                 <li>Unpaid taxes from previous periods</li>
                 <li>Underreported income or incorrect tax filings</li>
                 <li>Penalties and interest for late payments or non-compliance</li>
@@ -95,7 +95,7 @@ const DebtManagement = () => {
           <div className="application-process-card">
             <h3>Application Process</h3>
             <p>Taxpayers must write a letter addressed to the Commissioner General of RRA. This letter should:</p>
-            <ul className="requirements-list">
+            <ul className="minimal-list">
               <li>Identify the taxpayer's name and TIN</li>
               <li>Identify the tax period and tax type(s) concerned</li>
               <li>State the amount of tax due</li>
@@ -130,7 +130,7 @@ const DebtManagement = () => {
           <div className="waiver-process-card">
             <h3>Waiver Request Process</h3>
             <p>In order to request a waiver, taxpayers must write a letter addressed to the Commissioner General of RRA. This letter should:</p>
-            <ul className="requirements-list">
+            <ul className="minimal-list">
               <li>Identify the taxpayer's name and TIN</li>
               <li>Identify the tax period and tax type(s) concerned</li>
               <li>State the amount of tax due</li>
@@ -184,7 +184,7 @@ const DebtManagement = () => {
             </div>
             <div className="notice-content">
               <h3>Important Considerations</h3>
-              <ul className="considerations-list">
+              <ul className="minimal-list">
                 <li>Always respond promptly to RRA communications regarding tax debts</li>
                 <li>Consider installment plans if unable to pay in full</li>
                 <li>Provide complete and accurate information in all applications</li>

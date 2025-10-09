@@ -1,5 +1,5 @@
 import React from 'react';
-import { useLanguage } from '../contexts/LanguageContext';
+import { useLanguage } from '../hooks/useLanguage';
 
 const RealRegimeDeclaration = () => {
   const { currentLanguage } = useLanguage();
@@ -28,7 +28,7 @@ const RealRegimeDeclaration = () => {
           type: "list",
           items: [
             "Profit and Loss Account",
-            "Balance Sheet", 
+            "Balance Sheet",
             "Company Representative"
           ]
         },
@@ -357,7 +357,7 @@ const RealRegimeDeclaration = () => {
   return (
     <div className="page-container">
       <h1 className="professional-main-title">{currentContent.title}</h1>
-      
+
       <div className="content-section">
         {currentContent.content.map((item, index) => {
           if (item.type === 'paragraph') {
@@ -366,7 +366,7 @@ const RealRegimeDeclaration = () => {
             return <h2 key={index} className="content-heading">{item.text}</h2>;
           } else if (item.type === 'list') {
             return (
-              <ul key={index} className="content-list">
+              <ul key={index} className="minimal-list">
                 {item.items.map((listItem, itemIndex) => (
                   <li key={itemIndex} className="content-list-item">{listItem}</li>
                 ))}

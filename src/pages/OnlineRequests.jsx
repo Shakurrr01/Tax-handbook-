@@ -50,7 +50,7 @@ const OnlineRequests = () => {
               </p>
               <div className="service-features">
                 <h4>Available Services:</h4>
-                <ul className="features-list">
+                <ul className="minimal-list">
                   <li>Tax filing submissions</li>
                   <li>Payment processing</li>
                   <li>Declaration amendments</li>
@@ -75,7 +75,7 @@ const OnlineRequests = () => {
               </p>
               <div className="service-features">
                 <h4>Frequency Options:</h4>
-                <ul className="features-list">
+                <ul className="minimal-list">
                   <li>Quarterly to Monthly (VAT)</li>
                   <li>Quarterly to Monthly (PAYE)</li>
                   <li>Frequency adjustment requests</li>
@@ -100,7 +100,7 @@ const OnlineRequests = () => {
               </p>
               <div className="service-features">
                 <h4>Revision Process:</h4>
-                <ul className="features-list">
+                <ul className="minimal-list">
                   <li>Submit revision request</li>
                   <li>Provide supporting documentation</li>
                   <li>Review and approval process</li>
@@ -125,7 +125,7 @@ const OnlineRequests = () => {
               </p>
               <div className="service-features">
                 <h4>Document Services:</h4>
-                <ul className="features-list">
+                <ul className="minimal-list">
                   <li>Generate missing document numbers</li>
                   <li>Document verification</li>
                   <li>Period-specific document requests</li>
@@ -150,7 +150,7 @@ const OnlineRequests = () => {
               </p>
               <div className="service-features">
                 <h4>Closure Options:</h4>
-                <ul className="features-list">
+                <ul className="minimal-list">
                   <li>Complete business closure</li>
                   <li>Specific tax type closure</li>
                   <li>Final tax clearance</li>
@@ -175,7 +175,7 @@ const OnlineRequests = () => {
               </p>
               <div className="service-features">
                 <h4>Instalment Features:</h4>
-                <ul className="features-list">
+                <ul className="minimal-list">
                   <li>Payment plan requests</li>
                   <li>Instalment schedule creation</li>
                   <li>Payment tracking</li>
@@ -231,7 +231,7 @@ const OnlineRequests = () => {
             </div>
             <div className="notice-content">
               <h3>Important Guidelines</h3>
-              <ul className="guidelines-list">
+              <ul className="minimal-list">
                 <li>Ensure all required information is complete before submitting requests</li>
                 <li>Keep copies of all submitted requests and confirmations</li>
                 <li>Monitor the status of your requests through the e-tax system</li>

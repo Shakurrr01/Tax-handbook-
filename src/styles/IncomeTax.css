@@ -18,7 +18,6 @@
 }
 
 .tax-type-card:hover {
-  transform: translateY(-2px);
   box-shadow: var(--shadow);
 }
 
@@ -66,7 +65,6 @@
 }
 
 .regime-card:hover {
-  transform: translateY(-2px);
   box-shadow: var(--shadow);
 }
 
@@ -183,7 +181,6 @@
 }
 
 .deadline-card:hover {
-  transform: translateY(-2px);
   box-shadow: var(--shadow);
 }
 
@@ -324,7 +321,6 @@
 }
 
 .withholding-tax-card:hover {
-  transform: translateY(-2px);
   box-shadow: var(--shadow);
 }
 
@@ -413,7 +409,6 @@
 }
 
 .declaration-method-card:hover {
-  transform: translateY(-2px);
   box-shadow: var(--shadow);
 }
 
@@ -511,7 +506,6 @@
 }
 
 .guide-card:hover {
-  transform: translateY(-2px);
   box-shadow: var(--shadow);
 }
 
@@ -621,6 +615,7 @@
 }
 
 @media (max-width: 480px) {
+
   .tax-type-card,
   .regime-card,
   .deadline-card,

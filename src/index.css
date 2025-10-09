@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap');
 @import './components/Header.css';
-@import './components/Sidebar.css';
 @import './styles/Home.css';
 @import './styles/Pages.css';
 @import './styles/IncomeTax.css';
@@ -15,13 +14,13 @@
   /* Accessible Color Palette - WCAG AA Compliant */
 
   /* Primary Brand Colors - High Contrast */
-  --primary: #2563eb;
-  /* Blue 600 - Professional blue */
-  --primary-dark: #1d4ed8;
-  /* Blue 700 - Darker shade for hover states */
-  --primary-light: #3b82f6;
-  /* Blue 500 - Lighter shade for light backgrounds */
-  --primary-50: #eff6ff;
+  --primary: #093e61;
+  /* Navy Blue - Professional blue */
+  --primary-dark: #093e61;
+  /* Navy Blue - Darker shade for hover states */
+  --primary-light: #093e61;
+  /* Blue 700 - Lighter shade for light backgrounds */
+  --primary-50: #f8fafc;
   /* Light blue background to match new theme */
 
   /* Secondary Colors */
@@ -72,13 +71,13 @@
   --error-border: #fecaca;
   /* Red 200 - Border color */
 
-  --info: #0284c7;
-  /* Sky 600 - 4.5:1 contrast on white */
-  --info-light: #0ea5e9;
-  /* Sky 500 - 4.5:1 contrast on white */
-  --info-bg: #f0f9ff;
-  /* Sky 50 - Light background */
-  --info-border: #bae6fd;
+  --info: #093e61;
+  /* Navy Blue - 4.5:1 contrast on white */
+  --info-light: #093e61;
+  /* Navy Blue - 4.5:1 contrast on white */
+  --info-bg: #f8fafc;
+  /* Light background */
+  --info-border: #093e61;
   /* Sky 200 - Border color */
 
   /* UI Colors - High Contrast */
@@ -363,7 +362,7 @@ body {
   font-weight: 600;
   padding: 1rem 2rem;
   border-radius: 0.75rem;
-  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.3);
+  box-shadow: 0 4px 12px rgba(9, 62, 97, 0.3);
   text-transform: uppercase;
   letter-spacing: 0.5px;
   position: relative;
@@ -387,15 +386,14 @@ body {
 
 .btn-cta:hover {
   background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
-  box-shadow: 0 6px 20px rgba(30, 64, 175, 0.4);
-  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(9, 62, 97, 0.4);
   text-decoration: none;
   color: white;
 }
 
 .btn-cta:active {
   transform: translateY(0);
-  box-shadow: 0 2px 8px rgba(30, 64, 175, 0.3);
+  box-shadow: 0 2px 8px rgba(9, 62, 97, 0.3);
 }
 
 /* Primary Button - Main Action */
@@ -410,13 +408,12 @@ body {
   border-color: var(--primary-dark);
   text-decoration: none;
   color: white;
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.25);
+  box-shadow: 0 4px 12px rgba(9, 62, 97, 0.25);
 }
 
 .btn-primary:active {
   transform: translateY(0);
-  box-shadow: 0 2px 6px rgba(30, 64, 175, 0.2);
+  box-shadow: 0 2px 6px rgba(9, 62, 97, 0.2);
 }
 
 /* Secondary Button - Supporting Action */
@@ -431,7 +428,6 @@ body {
   border-color: var(--border-dark);
   text-decoration: none;
   color: var(--text-primary);
-  transform: translateY(-1px);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
@@ -453,7 +449,6 @@ body {
   border-color: var(--warning-dark);
   text-decoration: none;
   color: white;
-  transform: translateY(-1px);
   box-shadow: 0 4px 12px rgba(217, 119, 6, 0.25);
 }
 
@@ -473,13 +468,12 @@ body {
   background: var(--primary);
   color: white;
   text-decoration: none;
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.25);
+  box-shadow: 0 4px 12px rgba(9, 62, 97, 0.25);
 }
 
 .btn-outline:active {
   transform: translateY(0);
-  box-shadow: 0 2px 6px rgba(30, 64, 175, 0.2);
+  box-shadow: 0 2px 6px rgba(9, 62, 97, 0.2);
 }
 
 /* Success Button - Positive Actions */
@@ -494,7 +488,6 @@ body {
   border-color: var(--success-light);
   text-decoration: none;
   color: white;
-  transform: translateY(-1px);
   box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
 }
 
@@ -515,7 +508,6 @@ body {
   border-color: var(--error-light);
   text-decoration: none;
   color: white;
-  transform: translateY(-1px);
   box-shadow: 0 4px 12px rgba(220, 38, 38, 0.25);
 }
 

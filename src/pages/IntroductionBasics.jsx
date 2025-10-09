@@ -1,5 +1,5 @@
 import React from 'react';
-import { useLanguage } from '../contexts/LanguageContext';
+import { useLanguage } from '../hooks/useLanguage';
 import { BookOpen, Shield, FileText, Building, Library, Type, Scale, BarChart3, Search, DollarSign, Gavel, CreditCard, Gift, Mail, Smartphone, RefreshCw, Car, HelpCircle } from 'lucide-react';
 
 const IntroductionBasics = () => {

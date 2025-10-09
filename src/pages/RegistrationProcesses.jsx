@@ -1,6 +1,6 @@
 import React from 'react';
-import { useLanguage } from '../contexts/LanguageContext';
-import { ClipboardList, User, CreditCard, FileText, Search, Gavel, DollarSign, X, Mail, Smartphone, RefreshCw, Car, Building, Laptop, BookOpen } from 'lucide-react';
+import { useLanguage } from '../hooks/useLanguage';
+import { ClipboardList, User, CreditCard, FileText, Search, Gavel, DollarSign, X, Mail, Smartphone, RefreshCw, Car, Building, Laptop, BookOpen, Receipt, Globe, Gift } from 'lucide-react';
 
 const RegistrationProcesses = () => {
   const { currentLanguage } = useLanguage();

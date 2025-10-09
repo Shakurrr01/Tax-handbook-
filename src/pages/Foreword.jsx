@@ -1,4 +1,4 @@
-import { useLanguage } from '../contexts/LanguageContext';
+import { useLanguage } from '../hooks/useLanguage';
 import { useTranslations } from '../translations';
 import { User, Quote, Award, Target, Heart, CheckCircle, Star, Calendar, Building } from 'lucide-react';
 import { useState } from 'react';

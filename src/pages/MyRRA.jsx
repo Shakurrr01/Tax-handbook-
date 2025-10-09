@@ -3,11 +3,21 @@ import { User, LogIn, ExternalLink, Monitor, FileText, DollarSign, AlertTriangle
 const MyRRA = () => {
   return (
     <div className="page-container">
-      <div className="page-header">
-        <h1>MyRRA</h1>
-        <p className="page-subtitle">
-          Understanding the unified gateway for accessing RRA tax services
-        </p>
+      <div className="professional-header">
+        <div className="professional-header-content">
+          <div className="professional-title-container">
+            <div className="professional-title-icon">
+              <User size={24} />
+            </div>
+            <div className="professional-title-text">
+              <h1 className="professional-main-title">MyRRA</h1>
+              <div className="professional-title-divider"></div>
+              <p className="professional-title-description">
+                Understanding the unified gateway for accessing RRA tax services
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div className="page-content">
@@ -37,7 +47,7 @@ const MyRRA = () => {
               <p>
                 Visit RRA website and click on highlighted menu as per the following picture:
               </p>
-              
+
               <div className="login-steps">
                 <div className="login-step">
                   <div className="step-number">1</div>
@@ -46,7 +56,7 @@ const MyRRA = () => {
                     <p>Go to the official RRA website</p>
                   </div>
                 </div>
-                
+
                 <div className="login-step">
                   <div className="step-number">2</div>
                   <div className="step-content">
@@ -54,17 +64,17 @@ const MyRRA = () => {
                     <p>Look for the highlighted MyRRA menu option</p>
                   </div>
                 </div>
-                
+
                 <div className="login-step">
                   <div className="step-number">3</div>
                   <div className="step-content">
                     <h4>Direct Link Access</h4>
                     <p>
-                      Or click on the following link: 
-                      <a 
-                        href="https://myrra.rra.gov.rw/basic/login/indexLogin" 
-                        target="_blank" 
-                        rel="noopener noreferrer" 
+                      Or click on the following link:
+                      <a
+                        href="https://myrra.rra.gov.rw/basic/login/indexLogin"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="external-link"
                       >
                         https://myrra.rra.gov.rw/basic/login/indexLogin
@@ -78,7 +88,7 @@ const MyRRA = () => {
               <div className="login-options">
                 <h4>Login Options</h4>
                 <p>Once clicked, the following access picture will be displayed on the screen:</p>
-                
+
                 <div className="options-grid">
                   <div className="option-item">
                     <div className="option-icon">
@@ -89,7 +99,7 @@ const MyRRA = () => {
                       <p>Click on 'Sign Up' to access MyRRA for the first time</p>
                     </div>
                   </div>
-                  
+
                   <div className="option-item">
                     <div className="option-icon">
                       <LogIn size={20} />
@@ -99,7 +109,7 @@ const MyRRA = () => {
                       <p>Click on 'Login' if you already have credentials</p>
                     </div>
                   </div>
-                  
+
                   <div className="option-item">
                     <div className="option-icon">
                       <AlertTriangle size={20} />
@@ -124,7 +134,7 @@ const MyRRA = () => {
             </div>
             <div className="access-content">
               <p>Through MyRRA, the system displays:</p>
-              
+
               <div className="access-grid">
                 <div className="access-item">
                   <div className="access-item-icon">
@@ -135,7 +145,7 @@ const MyRRA = () => {
                     <p>View and manage your current tax declarations</p>
                   </div>
                 </div>
-                
+
                 <div className="access-item">
                   <div className="access-item-icon">
                     <AlertTriangle size={20} />
@@ -145,7 +155,7 @@ const MyRRA = () => {
                     <p>Check for any taxes that need to be declared</p>
                   </div>
                 </div>
-                
+
                 <div className="access-item">
                   <div className="access-item-icon">
                     <DollarSign size={20} />
@@ -169,7 +179,7 @@ const MyRRA = () => {
             </div>
             <div className="features-content">
               <p>MyRRA offers other features as displayed on below picture:</p>
-              
+
               <div className="features-notice">
                 <div className="notice-icon">
                   <CheckCircle size={20} />
@@ -177,14 +187,14 @@ const MyRRA = () => {
                 <div className="notice-content">
                   <h4>Comprehensive Tax Services</h4>
                   <p>
-                    MyRRA provides a unified platform for accessing all RRA services that were previously 
-                    scattered across multiple systems (E-Tax, LGT, ESW, NFR). This creates a more 
+                    MyRRA provides a unified platform for accessing all RRA services that were previously
+                    scattered across multiple systems (E-Tax, LGT, ESW, NFR). This creates a more
                     streamlined and user-friendly experience for taxpayers.
                   </p>
                 </div>
               </div>
-              
-              <div className="features-list">
+
+              <div className="minimal-list">
                 <h4>Key Benefits of MyRRA:</h4>
                 <ul>
                   <li><strong>Unified Access:</strong> Single login for all RRA services</li>
@@ -207,7 +217,7 @@ const MyRRA = () => {
             </div>
             <div className="notice-content">
               <h3>Important Guidelines</h3>
-              <ul className="guidelines-list">
+              <ul className="minimal-list">
                 <li>Keep your MyRRA credentials secure and confidential</li>
                 <li>Use a strong password and change it regularly</li>
                 <li>Log out after each session for security</li>

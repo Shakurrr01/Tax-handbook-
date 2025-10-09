@@ -1,5 +1,6 @@
 import React from 'react';
-import { useLanguage } from '../contexts/LanguageContext';
+import { useLanguage } from '../hooks/useLanguage';
+import { FileText } from 'lucide-react';
 
 const WithholdingTaxesDeclaration = () => {
   const { currentLanguage } = useLanguage();
@@ -129,25 +130,42 @@ const WithholdingTaxesDeclaration = () => {
 
   return (
     <div className="page-container">
-      <h1 className="professional-main-title">{currentContent.title}</h1>
-      
-      <div className="content-section">
-        {currentContent.content.map((item, index) => {
-          if (item.type === 'paragraph') {
-            return <p key={index} className="content-paragraph">{item.text}</p>;
-          } else if (item.type === 'heading') {
-            return <h2 key={index} className="content-heading">{item.text}</h2>;
-          } else if (item.type === 'list') {
-            return (
-              <ul key={index} className="content-list">
-                {item.items.map((listItem, itemIndex) => (
-                  <li key={itemIndex} className="content-list-item">{listItem}</li>
-                ))}
-              </ul>
-            );
-          }
-          return null;
-        })}
+      <div className="professional-header">
+        <div className="professional-header-content">
+          <div className="professional-title-container">
+            <div className="professional-title-icon">
+              <FileText size={24} />
+            </div>
+            <div className="professional-title-text">
+              <h1 className="professional-main-title">{currentContent.title}</h1>
+              <div className="professional-title-divider"></div>
+              <p className="professional-title-description">
+                Complete guide to declaring Withholding Taxes in Rwanda
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="page-content">
+        <div className="content-section">
+          {currentContent.content.map((item, index) => {
+            if (item.type === 'paragraph') {
+              return <p key={index} className="content-paragraph">{item.text}</p>;
+            } else if (item.type === 'heading') {
+              return <h2 key={index} className="content-heading">{item.text}</h2>;
+            } else if (item.type === 'list') {
+              return (
+                <ul key={index} className="content-list">
+                  {item.items.map((listItem, itemIndex) => (
+                    <li key={itemIndex} className="content-list-item">{listItem}</li>
+                  ))}
+                </ul>
+              );
+            }
+            return null;
+          })}
+        </div>
       </div>
     </div>
   );

@@ -269,7 +269,7 @@ const MotorVehicle = () => {
             </div>
             <div className="notice-content">
               <h3>Important Reminders</h3>
-              <ul className="guidelines-list">
+              <ul className="minimal-list">
                 <li>Ensure all documents are properly notarized and complete</li>
                 <li>Verify that the vehicle has no outstanding tax arrears</li>
                 <li>Both buyer and seller must have valid identification documents</li>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { useLanguage } from '../contexts/LanguageContext';
+import { useLanguage } from '../hooks/useLanguage';
 import { ClipboardList, Building, Users, Phone, Mail, MapPin } from 'lucide-react';
 
 const LgtRegistration = () => {
@@ -66,7 +66,7 @@ const LgtRegistration = () => {
             return <h2 key={index} className="content-heading">{item.text}</h2>;
           } else if (item.type === 'list') {
             return (
-              <ul key={index} className="content-list">
+              <ul key={index} className="minimal-list">
                 {item.items.map((listItem, itemIndex) => (
                   <li key={itemIndex} className="content-list-item">{listItem}</li>
                 ))}

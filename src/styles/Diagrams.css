@@ -20,7 +20,7 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(135deg, rgba(59, 130, 246, 0.02) 0%, rgba(245, 158, 11, 0.02) 100%);
+  background: linear-gradient(135deg, rgba(9, 62, 97, 0.02) 0%, rgba(245, 158, 11, 0.02) 100%);
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -30,7 +30,6 @@
 }
 
 .diagram-container:hover {
-  transform: translateY(-2px);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
   border-color: var(--primary);
 }
@@ -95,7 +94,7 @@
 }
 
 .flow-node:hover {
-  transform: translateY(-4px) scale(1.02);
+  transform: scale(1.02);
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
 }
 
@@ -185,12 +184,12 @@
 }
 
 .flow-condition {
-  background: rgba(59, 130, 246, 0.05);
+  background: rgba(9, 62, 97, 0.05);
   padding: 0.5rem 1rem;
   border-radius: 0.5rem;
   font-weight: 600;
   color: var(--text-primary);
-  border: 1px solid rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(9, 62, 97, 0.1);
 }
 
 .regime-details {
@@ -243,14 +242,14 @@
 }
 
 .calculation-step:hover {
-  transform: translateY(-4px) scale(1.02);
+  transform: scale(1.02);
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
 }
 
 .calculation-step.final {
-  background: linear-gradient(135deg, var(--success) 0%, #059669 100%);
-  color: white;
-  border-color: var(--success);
+  background: linear-gradient(135deg, #87CEEB 0%, #5dade2 100%);
+  color: #1e293b;
+  border-color: #87CEEB;
 }
 
 .step-number {
@@ -264,12 +263,12 @@
   border-radius: 50%;
   font-weight: 700;
   font-size: 1.125rem;
-  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+  box-shadow: 0 2px 8px rgba(9, 62, 97, 0.3);
   transition: all 0.3s ease;
 }
 
 .calculation-step.final .step-number {
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(30, 41, 59, 0.1);
 }
 
 .calculation-step h4 {
@@ -304,7 +303,7 @@
 }
 
 .rate-item {
-  background: rgba(59, 130, 246, 0.1);
+  background: rgba(9, 62, 97, 0.1);
   padding: 0.25rem 0.5rem;
   border-radius: 0.25rem;
   font-size: 0.75rem;
@@ -313,7 +312,7 @@
 }
 
 .calculation-step.final .rate-item {
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(30, 41, 59, 0.1);
 }
 
 /* VAT Calculation Diagram */
@@ -360,7 +359,7 @@
 }
 
 .vat-step:hover {
-  transform: translateY(-4px) scale(1.02);
+  transform: scale(1.02);
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
 }
 
@@ -379,7 +378,7 @@
   background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
   color: white;
   border-radius: 50%;
-  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+  box-shadow: 0 2px 8px rgba(9, 62, 97, 0.3);
   transition: all 0.3s ease;
 }
 
@@ -405,7 +404,7 @@
 }
 
 .example {
-  background: rgba(59, 130, 246, 0.1);
+  background: rgba(9, 62, 97, 0.1);
   padding: 0.5rem;
   border-radius: 0.5rem;
   font-size: 0.75rem;
@@ -450,19 +449,18 @@
 }
 
 .paye-step:hover {
-  transform: translateY(-2px);
   box-shadow: 0 8px 15px -3px rgba(0, 0, 0, 0.1);
 }
 
 .paye-arrow {
   font-size: 1.5rem;
-  color: #3b82f6;
+  color: #093e61;
   font-weight: bold;
   margin: 0 0.5rem;
 }
 
 .calculation-details {
-  background: rgba(59, 130, 246, 0.1);
+  background: rgba(9, 62, 97, 0.1);
   padding: 0.5rem;
   border-radius: 0.5rem;
   font-size: 0.75rem;
@@ -487,7 +485,7 @@
 }
 
 .deduction-item {
-  background: rgba(59, 130, 246, 0.1);
+  background: rgba(9, 62, 97, 0.1);
   padding: 0.25rem 0.5rem;
   border-radius: 0.25rem;
   font-size: 0.75rem;
@@ -520,7 +518,6 @@
 }
 
 .flow-step:hover {
-  transform: translateY(-2px);
   box-shadow: 0 8px 15px -3px rgba(0, 0, 0, 0.1);
 }
 
@@ -554,7 +551,6 @@
 }
 
 .duty-category:hover {
-  transform: translateY(-2px);
   box-shadow: 0 8px 15px -3px rgba(0, 0, 0, 0.1);
 }
 
@@ -573,7 +569,7 @@
 }
 
 .rate {
-  background: #3b82f6;
+  background: #093e61;
   color: white;
   padding: 0.25rem 0.75rem;
   border-radius: 0.5rem;
@@ -613,7 +609,6 @@
 }
 
 .business-type:hover {
-  transform: translateY(-2px);
   box-shadow: 0 8px 15px -3px rgba(0, 0, 0, 0.1);
 }
 
@@ -632,7 +627,7 @@
 }
 
 .type-badge {
-  background: #3b82f6;
+  background: #093e61;
   color: white;
   padding: 0.25rem 0.75rem;
   border-radius: 0.5rem;
@@ -652,7 +647,7 @@
   border-radius: 0.5rem;
   font-size: 0.875rem;
   color: #374151;
-  border-left: 3px solid #3b82f6;
+  border-left: 3px solid #093e61;
 }
 
 /* Responsive Design */
@@ -660,16 +655,16 @@
   .diagram-container {
     padding: 1.5rem;
   }
-  
+
   .flow-branches {
     flex-direction: column;
     align-items: center;
   }
-  
+
   .flow-branch {
     min-width: 100%;
   }
-  
+
   .tax-calculation-diagram,
   .vat-calculation-diagram,
   .paye-flow-diagram,
@@ -677,19 +672,19 @@
   .registration-flow-diagram {
     flex-direction: column;
   }
-  
+
   .calculation-arrow,
   .vat-arrow,
   .paye-arrow {
     transform: rotate(90deg);
     margin: 0.5rem 0;
   }
-  
+
   .duties-breakdown-diagram,
   .business-types-diagram {
     grid-template-columns: 1fr;
   }
-  
+
   .flow-node,
   .calculation-step,
   .vat-step,
@@ -703,11 +698,11 @@
   .diagram-container {
     padding: 1rem;
   }
-  
+
   .diagram-title h3 {
     font-size: 1.125rem;
   }
-  
+
   .flow-node,
   .calculation-step,
   .vat-step,
@@ -715,13 +710,13 @@
   .flow-step {
     padding: 1rem;
   }
-  
+
   .step-number {
     width: 2rem;
     height: 2rem;
     font-size: 1rem;
   }
-  
+
   .step-icon {
     width: 2.5rem;
     height: 2.5rem;

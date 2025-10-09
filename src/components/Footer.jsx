@@ -1,11 +1,7 @@
-import { useLanguage } from '../contexts/LanguageContext';
-import { useTranslations } from '../translations';
 import { X, Facebook, Instagram, Youtube, ArrowRight } from 'lucide-react';
 import './Footer.css';
 
 const Footer = () => {
-    const { currentLanguage } = useLanguage();
-    const { t } = useTranslations(currentLanguage);
 
     return (
         <footer className="global-footer">

@@ -1,5 +1,5 @@
 import { Shield, CheckCircle, Clock, AlertTriangle, FileText, Globe } from 'lucide-react';
-import { useLanguage } from '../contexts/LanguageContext';
+import { useLanguage } from '../hooks/useLanguage';
 import { useTranslations } from '../translations';
 
 const VDS = () => {
@@ -26,7 +26,7 @@ const VDS = () => {
                             <p>
                                 {t('vds.whatIsVDS.description')}
                             </p>
-                            <ul className="benefits-list">
+                            <ul className="minimal-list">
                                 {t('vds.whatIsVDS.benefits').map((benefit, index) => (
                                     <li key={index}>{benefit}</li>
                                 ))}

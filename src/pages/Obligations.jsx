@@ -30,7 +30,7 @@ const Obligations = () => {
             </div>
             <div className="info-content">
               <p>The general obligations of all taxpayers include:</p>
-              <ul className="obligations-list">
+              <ul className="minimal-list">
                 <li>Keeping RRA informed of any changes in contact details or physical address. Any changes must be reported to RRA within ten (10) days.</li>
                 <li>Keeping books of account, see below.</li>
                 <li>Submitting tax declarations and paying due taxes</li>
@@ -63,7 +63,7 @@ const Obligations = () => {
             <div className="requirement-card">
               <h3>Turnover: FRW 12,000,000 - FRW 20,000,000</h3>
               <p>Taxpayers must keep:</p>
-              <ul className="requirements-list">
+              <ul className="minimal-list">
                 <li>Record of daily purchases</li>
                 <li>Record of all financial transactions</li>
                 <li>Tax liability</li>
@@ -76,7 +76,7 @@ const Obligations = () => {
             <div className="requirement-card">
               <h3>Turnover: Above FRW 20,000,000</h3>
               <p>Taxpayers must also keep:</p>
-              <ul className="requirements-list">
+              <ul className="minimal-list">
                 <li>Record of assets and liabilities</li>
                 <li>Records of daily income and expenses</li>
                 <li>Records of stock inventory at the end of the period</li>

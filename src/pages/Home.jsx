@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, Calculator, FileText, Phone, Globe, Clock, Users, Shield, TrendingUp, Award, HelpCircle, Smartphone, Monitor, Search, Building, Info, Megaphone, Bell, LogIn } from 'lucide-react';
-import { useLanguage } from '../contexts/LanguageContext';
+import { useLanguage } from '../hooks/useLanguage';
 import { useTranslations } from '../translations';
 
 const Home = () => {
@@ -125,10 +125,6 @@ const Home = () => {
               <Phone size={14} />
               {t('home.hero.callCenter')}
             </a>
-            <Link to="/rra-info" className="btn btn-outline">
-              <HelpCircle size={14} />
-              {t('home.hero.aboutRRA')}
-            </Link>
           </div>
         </div>
         <div className="hero-stats">

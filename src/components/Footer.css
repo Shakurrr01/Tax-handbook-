@@ -173,7 +173,6 @@
 
 .contact-item:hover {
     background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.2) 100%);
-    transform: translateY(-3px);
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
     border-color: rgba(255, 107, 107, 0.5);
 }
@@ -219,7 +218,6 @@
     color: white;
     background: linear-gradient(135deg, #87CEEB 0%, #5B9BD5 100%);
     text-decoration: none;
-    transform: translateY(-3px);
     box-shadow: 0 8px 25px rgba(135, 206, 235, 0.4);
     border-color: #87CEEB;
 }
@@ -243,7 +241,6 @@
 
 .version-info:hover {
     background: linear-gradient(135deg, rgba(255, 255, 255, 0.25) 0%, rgba(255, 255, 255, 0.15) 100%);
-    transform: translateY(-2px);
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
 

@@ -38,7 +38,7 @@ const RegistrationExplanation = () => {
                             <p>
                                 According to the World Bank Ease of Doing Business Index 2019, Rwanda was the simplest and fastest country in East Africa in which to start a business.
                                 This Tax Handbook tries to promote this further, with a basic guide to business registration. For further questions visit the RDB website at
-                                https://rdb.rw/ or contact RDB directly at:
+                                <a href="https://rdb.rw/" target="_blank" rel="noopener noreferrer" className="external-link">https://rdb.rw/</a> or contact RDB directly at:
                             </p>
                             <div className="contact-details" style={{ marginTop: '0.75rem' }}>
                                 <div className="contact-item"><Building size={18} /> <span>Rwanda Development Board (RDB)</span></div>
@@ -47,7 +47,7 @@ const RegistrationExplanation = () => {
                                 <div className="contact-item"><span>Tel (Local): 1415</span></div>
                                 <div className="contact-item"><span>Tel (International): +250 727775170</span></div>
                                 <div className="contact-item"><Mail size={18} /> <span>Email: info@rdb.rw</span></div>
-                                <div className="contact-item"><ExternalLink size={18} /> <span>Website: https://rdb.rw/</span></div>
+                                <div className="contact-item"><ExternalLink size={18} /> <span>Website: <a href="https://rdb.rw/" target="_blank" rel="noopener noreferrer" className="external-link">https://rdb.rw/</a></span></div>
                             </div>
                         </div>
                     </div>
@@ -238,7 +238,7 @@ const RegistrationExplanation = () => {
                     <div className="documents-container">
                         <div className="document-category">
                             <h3>‘Domestic’ Company</h3>
-                            <div className="document-list">
+                            <div className="minimal-list">
                                 {[
                                     'Rwanda National ID or Passport (for all shareholders, directors, company secretaries, accountants)',
                                     'Notarised articles of association (if applicable)',
@@ -254,7 +254,7 @@ const RegistrationExplanation = () => {
                         </div>
                         <div className="document-category">
                             <h3>Individual ‘Enterprise’</h3>
-                            <div className="document-list">
+                            <div className="minimal-list">
                                 {['Rwanda National ID or Passport'].map((doc, index) => (
                                     <div key={index} className="document-item">
                                         <FileText size={16} />
@@ -265,7 +265,7 @@ const RegistrationExplanation = () => {
                         </div>
                         <div className="document-category">
                             <h3>‘Foreign’ Company</h3>
-                            <div className="document-list">
+                            <div className="minimal-list">
                                 {[
                                     'Rwanda National ID or Passport (for all shareholders, directors, company secretaries, accountants residing in Rwanda)',
                                     'Notarised power of attorney to present the company in Rwanda',

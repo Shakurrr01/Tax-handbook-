@@ -30,7 +30,7 @@ const Certificates = () => {
             </div>
             <div className="info-content">
               <p>There are six main types of certificates available from RRA. These are:</p>
-              <ul className="certificates-list">
+              <ul className="minimal-list">
                 <li>Value Added Tax (VAT) certificate</li>
                 <li>Tax Clearance Certificates (TCCs)</li>
                 <li>Compliance Certificate (Quitus Fiscal)</li>
@@ -110,7 +110,7 @@ const Certificates = () => {
           <div className="ebm-process-card">
             <h3>EBM Certificate Application Process</h3>
             <p>EBM Certificate is obtained by writing to the Assistant Commissioner in charge of Tax Control and Operational Support Division. The letter should indicate:</p>
-            <ul className="requirements-list">
+            <ul className="minimal-list">
               <li>Taxpayer name</li>
               <li>Taxpayer Identification Number (TIN)</li>
               <li>Reason of requesting</li>
@@ -207,7 +207,7 @@ const Certificates = () => {
                 <p>Click on 'TCC Quitus & other application'</p>
                 <p>Click on 'Apply here'</p>
                 <p>This loads the Certificates portal where you can:</p>
-                <ul className="process-list">
+                <ul className="minimal-list">
                   <li>Submit the request for the listed certificates</li>
                   <li>Check the progress</li>
                   <li>Download the certificate</li>
@@ -221,7 +221,7 @@ const Certificates = () => {
                 <p>Login into RRA E-Tax</p>
                 <p>Click on 'TCC, Quitus & Other applications'</p>
                 <p>This menu displays three options:</p>
-                <ul className="process-list">
+                <ul className="minimal-list">
                   <li>'Apply here' - to send a certificate request to RRA</li>
                   <li>'View request' - to check the status of submitted requests</li>
                   <li>'Tax arrears' - to display arrears details if any</li>
@@ -269,7 +269,7 @@ const Certificates = () => {
             </div>
             <div className="notice-content">
               <h3>Important Reminders</h3>
-              <ul className="reminders-list">
+              <ul className="minimal-list">
                 <li>Always check tax arrears before applying for TCC and Compliance Certificate (Quitus Fiscal)</li>
                 <li>Ensure all required information is complete before submitting applications</li>
                 <li>Keep copies of all application receipts and acknowledgements</li>

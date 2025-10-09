@@ -1,4 +1,4 @@
-import { Mail, FileText, ExternalLink, AlertTriangle, CheckCircle, Upload, MessageSquare } from 'lucide-react';
+import { Mail, FileText, ExternalLink, AlertTriangle, CheckCircle, Upload, MessageSquare, FileCheck, User, Globe, Phone, Building } from 'lucide-react';
 
 const CommunicateRRA = () => {
   return (
@@ -143,11 +143,11 @@ const CommunicateRRA = () => {
           <div className="accessibility-card">
             <div className="accessibility-grid">
               <div className="accessibility-item">
-                <h4>📋 TIN Holders</h4>
+                <h4><FileCheck size={20} style={{ display: 'inline', marginRight: '8px', verticalAlign: 'middle' }} />TIN Holders</h4>
                 <p>Taxpayers who have a Taxpayer Identification Number (TIN)</p>
               </div>
               <div className="accessibility-item">
-                <h4>👤 Non-TIN Holders</h4>
+                <h4><User size={20} style={{ display: 'inline', marginRight: '8px', verticalAlign: 'middle' }} />Non-TIN Holders</h4>
                 <p>Individuals who do not have a TIN but need to communicate with RRA</p>
               </div>
             </div>
@@ -162,7 +162,7 @@ const CommunicateRRA = () => {
             </div>
             <div className="notice-content">
               <h3>Important Guidelines</h3>
-              <ul className="guidelines-list">
+              <ul className="minimal-list">
                 <li>Ensure your letter is clear, concise, and professional</li>
                 <li>Include all necessary supporting documents if required</li>
                 <li>Provide accurate contact information for follow-up</li>
@@ -180,19 +180,19 @@ const CommunicateRRA = () => {
             <h3>Benefits of Online Letter Submission</h3>
             <div className="benefits-grid">
               <div className="benefit-item">
-                <h4>🚀 Convenience</h4>
+                <h4><Upload size={20} style={{ display: 'inline', marginRight: '8px', verticalAlign: 'middle' }} />Convenience</h4>
                 <p>Submit letters from anywhere with internet access</p>
               </div>
               <div className="benefit-item">
-                <h4>📱 Accessibility</h4>
+                <h4><CheckCircle size={20} style={{ display: 'inline', marginRight: '8px', verticalAlign: 'middle' }} />Accessibility</h4>
                 <p>Available to both TIN and non-TIN holders</p>
               </div>
               <div className="benefit-item">
-                <h4>📋 Tracking</h4>
+                <h4><FileText size={20} style={{ display: 'inline', marginRight: '8px', verticalAlign: 'middle' }} />Tracking</h4>
                 <p>Track the status of your letter submission</p>
               </div>
               <div className="benefit-item">
-                <h4>💾 Digital Records</h4>
+                <h4><FileCheck size={20} style={{ display: 'inline', marginRight: '8px', verticalAlign: 'middle' }} />Digital Records</h4>
                 <p>Maintain digital copies of all communications</p>
               </div>
             </div>
@@ -205,19 +205,19 @@ const CommunicateRRA = () => {
             <h3>Additional Contact Information</h3>
             <div className="contact-grid">
               <div className="contact-item">
-                <h4>🌐 Website</h4>
+                <h4><Globe size={20} style={{ display: 'inline', marginRight: '8px', verticalAlign: 'middle' }} />Website</h4>
                 <p>Visit <a href="https://www.rra.gov.rw" target="_blank" rel="noopener noreferrer" className="external-link">www.rra.gov.rw</a> for the letter submission portal</p>
               </div>
               <div className="contact-item">
-                <h4>📞 Phone Support</h4>
+                <h4><Phone size={20} style={{ display: 'inline', marginRight: '8px', verticalAlign: 'middle' }} />Phone Support</h4>
                 <p>Contact RRA for assistance with letter submission process</p>
               </div>
               <div className="contact-item">
-                <h4>📧 Email Support</h4>
+                <h4><Mail size={20} style={{ display: 'inline', marginRight: '8px', verticalAlign: 'middle' }} />Email Support</h4>
                 <p>Email support available for technical issues</p>
               </div>
               <div className="contact-item">
-                <h4>🏢 Office Visits</h4>
+                <h4><Building size={20} style={{ display: 'inline', marginRight: '8px', verticalAlign: 'middle' }} />Office Visits</h4>
                 <p>Visit RRA offices for in-person assistance if needed</p>
               </div>
             </div>

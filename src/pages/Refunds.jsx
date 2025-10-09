@@ -81,7 +81,7 @@ const Refunds = () => {
         {/* Refund Process Section */}
         <section className="content-section">
           <h2>What is the process for taxpayers to receive refunds?</h2>
-          
+
           <div className="process-grid">
             <div className="process-card">
               <h3>VAT Refunds</h3>
@@ -110,7 +110,7 @@ const Refunds = () => {
                 <p>
                   For all tax credits, the taxpayer must write a letter addressed to the tax administration. This means either addressed to:
                 </p>
-                <ul className="requirements-list">
+                <ul className="minimal-list">
                   <li>The 'Assistant Commissioner in charge of Filing and Payment Monitoring Division' in case of tax credits resulting from taxpayers' self-assessment</li>
                   <li>The 'Assistant Commissioner in charge of Debt Management Division' for tax credits resulting from tax administration assessments</li>
                 </ul>
@@ -162,7 +162,7 @@ const Refunds = () => {
             </div>
             <div className="notice-content">
               <h3>Important Reminders</h3>
-              <ul className="reminders-list">
+              <ul className="minimal-list">
                 <li>Ensure all documentation is complete and accurate when requesting refunds</li>
                 <li>Keep copies of all correspondence with RRA regarding refund requests</li>
                 <li>Tax credits can be used to offset current or future tax liabilities</li>

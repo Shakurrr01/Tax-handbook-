@@ -1,5 +1,5 @@
 import React from 'react';
-import { useLanguage } from '../contexts/LanguageContext';
+import { useLanguage } from '../hooks/useLanguage';
 import { Building, DollarSign, Gift, Shield, Scale, Car, Globe, Laptop, AlertTriangle, FileText, Monitor, Receipt } from 'lucide-react';
 
 const OtherTaxesEntities = () => {

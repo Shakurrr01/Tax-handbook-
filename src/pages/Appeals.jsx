@@ -78,7 +78,7 @@ const Appeals = () => {
           <div className="appeal-process-card">
             <h3>Appeal Letter Requirements</h3>
             <p>The appeal letter should include:</p>
-            <ul className="requirements-list">
+            <ul className="minimal-list">
               <li>Identify the taxpayer's name and TIN</li>
               <li>Identify the tax period and tax type(s) concerned</li>
               <li>State the decision that is being appealed</li>
@@ -97,7 +97,7 @@ const Appeals = () => {
               </div>
               <div className="timeline-item">
                 <h4>Possible Outcomes</h4>
-                <ul className="outcomes-list">
+                <ul className="minimal-list">
                   <li>Accept the appeal</li>
                   <li>Invite taxpayer to RRA offices for further explanation</li>
                   <li>Extend by additional 30 days and inform taxpayer</li>
@@ -106,7 +106,7 @@ const Appeals = () => {
               <div className="timeline-item">
                 <h4>If Not Satisfied</h4>
                 <p>Within <strong>30 days</strong>, taxpayer may:</p>
-                <ul className="outcomes-list">
+                <ul className="minimal-list">
                   <li>Apply for 'amicable agreement' with RRA</li>
                   <li>File case to the competent court</li>
                 </ul>
@@ -141,7 +141,7 @@ const Appeals = () => {
               <p>
                 The types of supporting documents may vary depending upon the circumstances of the appeal, but typically include:
               </p>
-              <ul className="documents-list">
+              <ul className="minimal-list">
                 <li>Invoices</li>
                 <li>Proof of payment</li>
                 <li>Books of account</li>
@@ -180,7 +180,7 @@ const Appeals = () => {
             </div>
             <div className="notice-content">
               <h3>Important Considerations</h3>
-              <ul className="considerations-list">
+              <ul className="minimal-list">
                 <li>Ensure all supporting documents are complete and accurate</li>
                 <li>Pay undisputed portions of tax to avoid additional penalties</li>
                 <li>Keep copies of all correspondence and documentation</li>

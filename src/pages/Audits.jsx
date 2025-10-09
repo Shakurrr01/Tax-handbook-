@@ -56,7 +56,7 @@ const Audits = () => {
             </div>
             <div className="info-content">
               <p>There are five main types of audits:</p>
-              <ul className="audit-types-list">
+              <ul className="minimal-list">
                 <li>Comprehensive audit</li>
                 <li>Issue-oriented audit</li>
                 <li>Desk audit</li>

@@ -278,7 +278,7 @@ const VATReward = () => {
             </div>
             <div className="notice-content">
               <h3>Important Reminders</h3>
-              <ul className="reminders-list">
+              <ul className="minimal-list">
                 <li>Always request EBM invoices when making purchases</li>
                 <li>Ensure your mobile number is correctly recorded on invoices</li>
                 <li>Register in the VAT reward system to be eligible</li>

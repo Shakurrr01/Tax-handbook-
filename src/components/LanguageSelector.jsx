@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { ChevronDown } from 'lucide-react';
-import { useLanguage } from '../contexts/LanguageContext';
+import { useLanguage } from '../hooks/useLanguage';
 import { useTranslations } from '../translations';
 
 const LanguageSelector = () => {
@@ -24,6 +24,11 @@ const LanguageSelector = () => {
   }, []);
 
   const handleLanguageChange = (languageCode) => {
+    // Make Kinyarwanda (rw) a dummy button - don't change language
+    if (languageCode === 'rw') {
+      setIsOpen(false);
+      return;
+    }
     changeLanguage(languageCode);
     setIsOpen(false);
   };
@@ -44,8 +49,9 @@ const LanguageSelector = () => {
           {Object.entries(languages).map(([code, language]) => (
             <button
               key={code}
-              className={`language-option ${code === currentLanguage ? 'active' : ''}`}
+              className={`language-option ${code === currentLanguage ? 'active' : ''} ${code === 'rw' ? 'disabled' : ''}`}
               onClick={() => handleLanguageChange(code)}
+              disabled={code === 'rw'}
             >
               <span className="language-name">{language.name}</span>
               {code === currentLanguage && (

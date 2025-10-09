@@ -355,7 +355,7 @@ const Registration = () => {
           <div className="documents-container">
             <div className="document-category">
               <h3>'Domestic' Company</h3>
-              <div className="document-list">
+              <div className="minimal-list">
                 {domesticDocuments.map((doc, index) => (
                   <div key={index} className="document-item">
                     <FileText size={16} />
@@ -366,7 +366,7 @@ const Registration = () => {
             </div>
             <div className="document-category">
               <h3>Individual 'Enterprise'</h3>
-              <div className="document-list">
+              <div className="minimal-list">
                 {enterpriseDocuments.map((doc, index) => (
                   <div key={index} className="document-item">
                     <FileText size={16} />
@@ -377,7 +377,7 @@ const Registration = () => {
             </div>
             <div className="document-category">
               <h3>'Foreign' Company</h3>
-              <div className="document-list">
+              <div className="minimal-list">
                 {foreignDocuments.map((doc, index) => (
                   <div key={index} className="document-item">
                     <FileText size={16} />

@@ -1,5 +1,5 @@
 import React from 'react';
-import { useLanguage } from '../contexts/LanguageContext';
+import { useLanguage } from '../hooks/useLanguage';
 import { FileText, Gamepad2, Mountain, TrendingUp, Car, Plane, Building, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
