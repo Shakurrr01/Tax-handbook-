@@ -9,9 +9,9 @@ export const LanguageProvider = ({ children }) => {
   });
 
   const languages = {
-    en: { name: 'English', flag: '🇬🇧', code: 'en' }, // England/UK flag for English
-    fr: { name: 'Français', flag: '🇫🇷', code: 'fr' }, // France flag for French
-    rw: { name: 'Kinyarwanda', flag: '🇷🇼', code: 'rw' } // Rwanda flag for Kinyarwanda
+    en: { name: 'English', flag: './images/flags/uk-flag.svg', code: 'en' }, // UK flag for English
+    fr: { name: 'Français', flag: './images/flags/france-flag.svg', code: 'fr' }, // France flag for French
+    rw: { name: 'Kinyarwanda', flag: './images/flags/rwanda-flag.svg', code: 'rw' } // Rwanda flag for Kinyarwanda
   };
 
   const changeLanguage = (languageCode) => {

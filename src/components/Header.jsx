@@ -147,7 +147,7 @@ const Header = ({ searchQuery, setSearchQuery }) => {
             <Link to="/" className="logo">
               <div className="logo-content">
                 <img
-                  src="/images/rra-logo.png"
+                  src="./images/rra-logo.png"
                   alt="RRA Logo"
                   className="logo-image"
                 />

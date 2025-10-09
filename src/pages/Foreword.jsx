@@ -81,7 +81,7 @@ const Foreword = () => {
                 <div className="foreword-image-section">
                     <div className="commissioner-card">
                         <img
-                            src="/images/General_Commisioner.png"
+                            src="./images/General_Commisioner.png"
                             alt={t('foreword.commissionerGeneral')}
                             className="commissioner-photo"
                         />
@@ -108,8 +108,8 @@ const Foreword = () => {
 
                     <div className="foreword-paragraphs">
                         {paragraphs.map((paragraph, index) => (
-                            <div 
-                                key={index} 
+                            <div
+                                key={index}
                                 className={`paragraph-card ${activeSection === index ? 'active' : ''}`}
                                 onClick={() => setActiveSection(index)}
                             >

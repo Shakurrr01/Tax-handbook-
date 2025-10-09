@@ -40,6 +40,11 @@ const LanguageSelector = () => {
         onClick={() => setIsOpen(!isOpen)}
         aria-label={t('common.selectLanguage')}
       >
+        <img
+          src={currentLanguageInfo.flag}
+          alt={`${currentLanguageInfo.name} flag`}
+          className="language-flag"
+        />
         <span className="language-name">{currentLanguageInfo.name}</span>
         <ChevronDown size={14} className={`chevron ${isOpen ? 'rotate' : ''}`} />
       </button>
@@ -53,6 +58,11 @@ const LanguageSelector = () => {
               onClick={() => handleLanguageChange(code)}
               disabled={code === 'rw'}
             >
+              <img
+                src={language.flag}
+                alt={`${language.name} flag`}
+                className="language-flag"
+              />
               <span className="language-name">{language.name}</span>
               {code === currentLanguage && (
                 <div className="checkmark">✓</div>
